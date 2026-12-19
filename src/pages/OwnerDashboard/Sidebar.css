@@ -1,0 +1,303 @@
+
+.owner-sidebar {
+  width: 255px;
+  min-width: 255px;
+  min-height: 100vh;
+  background: #062C30;
+  border-right: 1px solid #0B6B6E;
+  padding: 28px 17px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.sidebar-logo {
+  padding: 0 12px;
+  margin-bottom: 42px;
+}
+
+.sidebar-logo h2 {
+  font-size: 27px;
+  color: #2ED4C7;
+  margin: 0;
+  font-weight: 800;
+}
+
+.sidebar-logo h2 span {
+  color: #D9FAF6;
+}
+
+.sidebar-logo p {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #82ECE4;
+  margin-top: 7px;
+}
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex-grow: 1;
+  overflow-y: auto;
+  min-height:0;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  border-radius: 9px;
+  text-decoration: none;
+  color: #82ECE4;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.sidebar-icon {
+  width: 22px;
+  min-width: 22px;
+  font-size: 19px;
+  text-align: center;
+}
+
+.sidebar-link:hover {
+  background: #0B6B6E;
+  color: #D9FAF6;
+}
+
+.sidebar-link.active {
+  background: #0B6B6E;
+  color: #FFFFFF;
+  font-weight: 700;
+  border-left: 3px solid #2ED4C7;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 22px;
+  border-top: 1px solid #0B6B6E;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sidebar-settings {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  color: #82ECE4;
+  font-size: 13px;
+}
+
+.sidebar-logout {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #FF9999;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sidebar-logout:hover {
+  background: #0B6B6E;
+  color: #FFFFFF;
+}
+
+ 
+/* Large desktops: 1440px and above */
+@media (min-width: 1440px) {
+  .owner-sidebar {
+    width: 270px;
+    min-width: 270px;
+    padding: 32px 20px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 30px;
+  }
+
+  .sidebar-link {
+    font-size: 14px;
+    padding: 14px 15px;
+  }
+}
+
+/* Laptops: 1025px to 1439px */
+@media (min-width: 1025px) and (max-width: 1439px) {
+  .owner-sidebar {
+    width: 255px;
+    min-width: 255px;
+    padding: 26px 16px;
+  }
+}
+
+/* Tablets and small laptops: 769px to 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .owner-sidebar {
+    width: 225px;
+    min-width: 225px;
+    padding: 22px 12px;
+  }
+
+  .sidebar-logo {
+    margin-bottom: 30px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 23px;
+  }
+
+  .sidebar-link {
+    font-size: 12px;
+    padding: 12px 9px;
+    gap: 9px;
+  }
+
+  .sidebar-icon {
+    font-size: 17px;
+  }
+}
+
+/* Tablets and mobile: 481px to 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+  .owner-sidebar {
+    width: 210px;
+    min-width: 210px;
+    height: 100vh;
+    padding: 20px 10px;
+  }
+
+  .sidebar-logo {
+    margin-bottom: 24px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 21px;
+  }
+
+  .sidebar-link {
+    font-size: 12px;
+    padding: 11px 8px;
+    gap: 8px;
+  }
+
+  .sidebar-icon {
+    font-size: 17px;
+  }
+}
+
+/* Mobile phones: 321px to 480px */
+@media (min-width: 321px) and (max-width: 480px) {
+  .owner-sidebar {
+    width: 185px;
+    min-width: 185px;
+    height: 100vh;
+    padding: 18px 8px;
+  }
+
+  .sidebar-logo {
+    padding: 0 6px;
+    margin-bottom: 22px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 20px;
+  }
+
+  .sidebar-logo p {
+    font-size: 8px;
+  }
+
+  .sidebar-navigation {
+    gap: 5px;
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  .sidebar-link {
+    font-size: 11px;
+    padding: 11px 7px;
+    gap: 7px;
+    flex-shrink: 0;
+  }
+
+  .sidebar-icon {
+    width: 19px;
+    min-width: 19px;
+    font-size: 16px;
+  }
+
+  .sidebar-bottom {
+    padding-top: 12px;
+  }
+
+  .sidebar-logout,
+  .sidebar-settings {
+    font-size: 11px;
+    padding: 11px 7px;
+  }
+}
+
+/* Very small phones: 320px and below */
+@media (max-width: 320px) {
+  .owner-sidebar {
+    width: 155px;
+    min-width: 155px;
+    height: 100vh;
+    padding: 15px 6px;
+  }
+
+  .sidebar-logo {
+    padding: 0 4px;
+    margin-bottom: 18px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 18px;
+  }
+
+  .sidebar-logo p {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .sidebar-navigation {
+    gap: 4px;
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  .sidebar-link {
+    font-size: 10px;
+    padding: 10px 5px;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  .sidebar-icon {
+    width: 17px;
+    min-width: 17px;
+    font-size: 14px;
+  }
+
+  .sidebar-bottom {
+    padding-top: 10px;
+  }
+
+  .sidebar-logout,
+  .sidebar-settings {
+    font-size: 10px;
+    padding: 10px 5px;
+  }
+}

@@ -1,0 +1,221 @@
+.tenant-complaints-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  color: #243638;
+}
+
+.tenant-complaints-page > h2 {
+  margin: 0 0 8px;
+  color: #062c30;
+  font-size: clamp(24px, 3vw, 30px);
+}
+
+.tenant-complaints-page > p {
+  margin: 0 0 22px;
+  color: #607477;
+  line-height: 1.6;
+}
+
+.tenant-complaints-page form {
+  display: grid;
+  gap: 10px;
+  max-width: 720px;
+  padding: clamp(18px, 3vw, 28px);
+  margin: 0 0 34px;
+  border: 1px solid #dce7e8;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(6, 44, 48, 0.06);
+}
+
+.tenant-complaints-page form h3 {
+  margin: 0 0 8px;
+  color: #062c30;
+}
+
+.tenant-complaints-page form label {
+  margin-top: 5px;
+  color: #243638;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.tenant-complaints-page form input,
+.tenant-complaints-page form select,
+.tenant-complaints-page form textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #dce7e8;
+  border-radius: 9px;
+  background: #fff;
+  color: #243638;
+  font: inherit;
+}
+
+.tenant-complaints-page form textarea {
+  min-height: 130px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.tenant-complaints-page form select:focus,
+.tenant-complaints-page form input:focus,
+.tenant-complaints-page form textarea:focus {
+  border-color: #0fa3ab;
+  box-shadow: 0 0 0 3px rgba(15, 163, 171, 0.14);
+  outline: 0;
+}
+
+.tenant-complaints-page form button {
+  justify-self: start;
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: #0fa3ab;
+  color: #fff;
+  font-weight: 650;
+}
+
+.tenant-complaints-page form button:hover:not(:disabled) {
+  background: #0b6b6e;
+}
+
+.tenant-complaints-page form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.tenant-complaints-page > h3 {
+  margin: 0 0 16px;
+  color: #062c30;
+  font-size: 19px;
+}
+
+.tenant-complaints-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 18px;
+}
+
+.tenant-complaints-page .tenant-complaint-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #dce7e8;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(6, 44, 48, 0.06);
+}
+
+.tenant-complaints-page .tenant-complaint-card h4 {
+  margin: 0 0 12px;
+  color: #062c30;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.tenant-complaints-page .tenant-complaint-card p {
+  margin: 10px 0;
+  color: #52686b;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.tenant-complaints-page .tenant-complaint-card > p:first-of-type {
+  padding: 12px;
+  border-radius: 9px;
+  background: #f5f8f9;
+  white-space: pre-wrap;
+}
+
+.tenant-complaint-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #dce7e8;
+}
+
+.tenant-complaint-status-row > strong,
+.tenant-owner-response > strong {
+  color: #062c30;
+  font-size: 13px;
+}
+
+.tenant-complaints-page .tenant-complaint-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #d9faf6;
+  color: #062c30;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.tenant-complaints-page .tenant-complaint-status.in-progress {
+  background: #82ece4;
+  color: #062c30;
+}
+
+.tenant-complaints-page .tenant-complaint-status.resolved {
+  background: #0b6b6e;
+  color: #fff;
+}
+
+.tenant-owner-response {
+  margin-top: 4px;
+  padding: 13px;
+  border: 1px solid #dce7e8;
+  border-radius: 10px;
+  background: #f5fcfb;
+}
+
+.tenant-complaints-page .tenant-owner-response p {
+  margin: 6px 0 0;
+}
+
+.tenant-complaints-page .tenant-complaint-card small {
+  display: block;
+  margin-top: 14px;
+  color: #607477;
+}
+
+.tenant-complaints-page .complaints-empty,
+.tenant-complaints-page .complaints-loading {
+  padding: 22px;
+  border: 1px dashed #82ece4;
+  border-radius: 12px;
+  background: #f5fcfb;
+  color: #52686b;
+}
+
+.tenant-complaints-page .error-message,
+.tenant-complaints-page .success-message {
+  padding: 12px 14px;
+  border-radius: 9px;
+}
+
+.tenant-complaints-page .success-message {
+  border: 1px solid #82ece4;
+  background: #d9faf6;
+  color: #0b6b6e;
+}
+
+@media (max-width: 600px) {
+  .tenant-complaints-page form {
+    margin-bottom: 26px;
+  }
+
+  .tenant-complaints-page form button {
+    width: 100%;
+  }
+
+  .tenant-complaints-page .tenant-complaint-card {
+    padding: 18px;
+  }
+}

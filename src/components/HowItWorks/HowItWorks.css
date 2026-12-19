@@ -1,0 +1,19 @@
+.how-it-works {
+  background: #0F172A;
+}
+
+.step-card {
+  position: relative;
+}
+
+.step-number {
+  margin-bottom: 18px;
+  color: #218653;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.step-card .feature-icon {
+  margin-bottom: 22px;
+}

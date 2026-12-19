@@ -1,0 +1,1390 @@
+:root {
+  --deep-ocean: #062c30;
+  --ocean-teal: #0b6b6e;
+  --arctic-teal: #0fa3ab;
+  --tropical-aqua: #2ed4c7;
+  --ice-mint: #82ece4;
+  --frozen-mint: #d9faf6;
+  --white: #ffffff;
+  --light-grey: #f5f8f9;
+  --dark-text: #243638;
+  --border-grey: #dce7e8;
+  --surface-shadow: 0 8px 24px rgba(6, 44, 48, 0.06);
+  --primary: var(--arctic-teal);
+  --primary-hover: var(--ocean-teal);
+  --secondary: var(--ice-mint);
+  --tertiary: var(--tropical-aqua);
+  --neutral: var(--deep-ocean);
+  --background: var(--light-grey);
+  --text-muted: #607477;
+  --border: var(--border-grey);
+  --soft-purple: var(--frozen-mint);
+  --soft-gold: var(--frozen-mint);
+  --se-purple: var(--arctic-teal);
+  --se-purple-hover: var(--ocean-teal);
+  --se-purple-soft: var(--frozen-mint);
+  --se-purple-border: var(--ice-mint);
+  --se-charcoal: var(--deep-ocean);
+  --se-gold: var(--tropical-aqua);
+  --se-background: var(--light-grey);
+  --se-surface: var(--white);
+  --se-muted: #607477;
+}
+
+body {
+  color: var(--dark-text);
+  background: var(--light-grey);
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  color: var(--dark-text);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--arctic-teal) !important;
+  box-shadow: 0 0 0 3px rgba(15, 163, 171, 0.14);
+  outline: 0;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--arctic-teal);
+}
+
+input[type="file"] {
+  max-width: 100%;
+  padding: 9px;
+  border: 1px solid var(--border-grey);
+  border-radius: 9px;
+  background: var(--light-grey);
+}
+
+input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+  cursor: pointer;
+}
+
+/* Public pages */
+.navbar {
+  position: relative;
+  z-index: 5;
+  background: var(--deep-ocean);
+  border-bottom-color: rgba(130, 236, 228, 0.15);
+  font-family: inherit;
+}
+
+.navbar-logo span,
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: var(--ice-mint);
+}
+
+.navbar-links a {
+  transition: color 160ms ease;
+}
+
+.login-btn {
+  color: var(--frozen-mint);
+}
+
+.register-btn,
+.hero-search-btn,
+.featured-details-btn,
+.pg-details-btn,
+.booking-request-btn,
+.booking-submit-btn {
+  background: var(--arctic-teal);
+  color: var(--white);
+}
+
+.register-btn:hover,
+.hero-search-btn:hover,
+.featured-details-btn:hover,
+.pg-details-btn:hover,
+.booking-request-btn:hover,
+.booking-submit-btn:hover {
+  background: var(--ocean-teal);
+  color: var(--white);
+}
+
+.hero,
+.featured-section,
+.why-choose-us,
+.how-it-works {
+  background: var(--frozen-mint);
+  color: var(--dark-text);
+  font-family: inherit;
+}
+
+.hero {
+  padding: clamp(40px, 6vw, 78px) max(5%, calc((100% - 1320px) / 2));
+}
+
+.hero-badge,
+.featured-label,
+.section-label,
+.step-number,
+.pg-eyebrow {
+  color: var(--ocean-teal);
+}
+
+.hero-content h1,
+.featured-heading h2,
+.why-heading h2 {
+  color: var(--deep-ocean);
+}
+
+.hero-content h1 span,
+.why-heading h2 span {
+  color: var(--arctic-teal);
+}
+
+.hero-content > p,
+.hero-highlights,
+.featured-heading > div > p:last-child,
+.why-heading p {
+  color: #52686b;
+}
+
+.hero-search {
+  border-color: var(--border-grey);
+  box-shadow: var(--surface-shadow);
+}
+
+.search-field span,
+.hero-floating-card strong {
+  color: var(--deep-ocean);
+}
+
+.floating-icon,
+.feature-icon {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.hero-floating-card {
+  box-shadow: var(--surface-shadow);
+}
+
+.featured-grid,
+.features-grid {
+  gap: 20px;
+}
+
+.featured-card,
+.feature-card {
+  background: var(--white);
+  border-color: var(--border-grey);
+  box-shadow: var(--surface-shadow);
+}
+
+.featured-card-content h3,
+.feature-card h3 {
+  color: var(--deep-ocean);
+}
+
+.featured-location,
+.featured-description,
+.feature-card p {
+  color: #52686b;
+}
+
+.featured-amenities span {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.featured-rent {
+  color: var(--ocean-teal);
+}
+
+.featured-rent span {
+  color: #607477;
+}
+
+.featured-badge,
+.pg-badge.featured,
+.pg-badge.verified {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.verified-badge {
+  background: var(--ocean-teal);
+  color: var(--white);
+}
+
+.image-placeholder {
+  color: var(--ocean-teal);
+  background: linear-gradient(135deg, var(--frozen-mint), var(--ice-mint));
+}
+
+.view-all-btn {
+  background: var(--arctic-teal);
+  border-color: var(--arctic-teal);
+  color: var(--white);
+}
+
+.view-all-btn:hover {
+  color: var(--ocean-teal);
+  border-color: var(--ocean-teal);
+  background: var(--white);
+}
+
+.site-footer {
+  background: var(--deep-ocean);
+  color: var(--frozen-mint);
+}
+
+.footer-brand h2,
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--ice-mint);
+}
+
+.footer-brand p,
+.footer-contact p,
+.footer-links a,
+.footer-contact a,
+.footer-bottom p,
+.footer-bottom span {
+  color: #c2dcda;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-brand h4 {
+  color: var(--white);
+}
+
+.footer-bottom {
+  border-top-color: rgba(217, 250, 246, 0.2);
+}
+
+.login-page,
+.register-page {
+  background: var(--frozen-mint);
+  font-family: inherit;
+}
+
+.login-card,
+.register-card {
+  border: 1px solid var(--border-grey);
+  box-shadow: 0 16px 40px rgba(6, 44, 48, 0.1);
+}
+
+.login-logo,
+.login-card h1,
+.register-logo,
+.register-card h1 {
+  color: var(--deep-ocean);
+}
+
+.login-logo span,
+.register-logo span {
+  color: var(--arctic-teal);
+}
+
+.login-card label,
+.register-card label {
+  color: var(--dark-text);
+}
+
+.login-card input,
+.register-card input,
+.register-card select {
+  border-color: var(--border-grey);
+}
+
+.login-card input:focus,
+.register-card input:focus,
+.register-card select:focus {
+  border-color: var(--arctic-teal);
+  box-shadow: 0 0 0 3px rgba(15, 163, 171, 0.14);
+}
+
+.login-button,
+.register-button {
+  background: var(--arctic-teal);
+  color: var(--white);
+}
+
+.login-button:hover:not(:disabled),
+.register-button:hover {
+  background: var(--ocean-teal);
+}
+
+.login-register a,
+.register-login a {
+  color: var(--ocean-teal);
+}
+
+.login-role-option {
+  border-color: var(--border-grey);
+  color: var(--deep-ocean);
+}
+
+.login-role-option:hover,
+.login-role-option.active {
+  border-color: var(--arctic-teal);
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.pg-listings,
+.pg-details,
+.owner-pg-page {
+  background: var(--light-grey);
+  color: var(--dark-text);
+}
+
+.pg-listings-header h1,
+.pg-info h2,
+.pg-heading h1,
+.pg-section h2,
+.room-card-header h3 {
+  color: var(--deep-ocean);
+}
+
+.pg-filter-bar,
+.pg-card,
+.pg-section,
+.room-card {
+  border-color: var(--border-grey);
+  box-shadow: var(--surface-shadow);
+}
+
+.pg-search-box,
+.pg-rent-select {
+  border-color: var(--border-grey);
+}
+
+.pg-search-box:focus-within {
+  border-color: var(--arctic-teal);
+  box-shadow: 0 0 0 3px rgba(15, 163, 171, 0.12);
+}
+
+.search-icon,
+.pg-rent strong,
+.pg-heading h2,
+.room-rent {
+  color: var(--ocean-teal);
+}
+
+.pg-amenities span,
+.pg-tag {
+  background: var(--frozen-mint);
+  border-color: var(--ice-mint);
+  color: var(--ocean-teal);
+}
+
+.pg-clear-btn {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.pg-clear-btn:hover {
+  background: var(--ocean-teal);
+  color: var(--white);
+}
+
+.back-link,
+.pg-error a {
+  color: var(--ocean-teal);
+}
+
+.pg-heading {
+  border-bottom-color: var(--border-grey);
+}
+
+.food-menu-item {
+  border-color: var(--border-grey);
+  background: var(--frozen-mint);
+}
+
+.room-status.available {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.bed-item {
+  background: var(--light-grey);
+  border-color: var(--border-grey);
+}
+
+.booking-request-form {
+  background: var(--light-grey);
+  border-color: var(--border-grey);
+}
+
+.booking-request-form h3 {
+  color: var(--deep-ocean);
+}
+
+.booking-cancel-btn {
+  border-color: var(--border-grey);
+  color: var(--dark-text);
+}
+
+/* Owner dashboard */
+.dashboard-layout,
+.tenant-dashboard {
+  background: var(--light-grey);
+}
+
+.dashboard-content,
+.tenant-main {
+  min-width: 0;
+}
+
+.owner-sidebar {
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  height: 100vh;
+  background: var(--deep-ocean);
+  border-right: 0;
+  color: var(--frozen-mint);
+}
+
+.sidebar-logo h2,
+.sidebar-logo h2 span {
+  color: var(--white);
+}
+
+.sidebar-logo h2 span {
+  color: var(--ice-mint);
+}
+
+.sidebar-logo p {
+  color: #a7cfcc;
+}
+
+.sidebar-link,
+.sidebar-settings {
+  color: #c6dfdd;
+}
+
+.sidebar-link:hover,
+.sidebar-settings:hover {
+  background: rgba(130, 236, 228, 0.12);
+  color: var(--white);
+}
+
+.sidebar-link.active {
+  border-left: 0;
+  background: var(--ocean-teal);
+  color: var(--white);
+}
+
+.sidebar-bottom {
+  border-top-color: rgba(217, 250, 246, 0.2);
+}
+
+.sidebar-logout {
+  color: #ffd1d1;
+}
+
+.sidebar-logout:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+}
+
+.owner-sidebar > a {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  border-radius: 9px;
+  color: #c6dfdd;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.owner-sidebar > a:hover {
+  background: rgba(130, 236, 228, 0.12);
+  color: var(--white);
+}
+
+.sidebar-settings {
+  padding: 13px 14px;
+  font-size: 13px;
+}
+
+.dashboard-header {
+  background: var(--white);
+  border-bottom-color: var(--border-grey);
+}
+
+.dashboard-header h2,
+.page-heading h1,
+.dashboard-page,
+.property-card h2,
+.room-card-header h3,
+.dashboard-section h2,
+.dashboard-section h3 {
+  color: var(--deep-ocean);
+}
+
+.dashboard-header p,
+.page-heading p,
+.dashboard-page > p {
+  color: #607477;
+}
+
+.dashboard-main {
+  padding: clamp(18px, 3vw, 34px);
+}
+
+.notification-button:hover,
+.owner-avatar {
+  background: var(--frozen-mint);
+  border-color: var(--ice-mint);
+  color: var(--ocean-teal);
+}
+
+.add-pg-button,
+.primary-button,
+.notice-form button,
+.approve-btn,
+.view-form-btn,
+.refresh-documents-btn,
+.add-pg-btn,
+.owner-pg-submit,
+.documentation-submit,
+.tenant-payment-submit,
+.tenant-complaints-page form button,
+.tenant-access-error button {
+  background: var(--arctic-teal);
+  color: var(--white);
+}
+
+.add-pg-button:hover,
+.primary-button:hover,
+.notice-form button:hover,
+.approve-btn:hover,
+.view-form-btn:hover,
+.refresh-documents-btn:hover,
+.add-pg-btn:hover,
+.owner-pg-submit:hover,
+.documentation-submit:hover:not(:disabled),
+.tenant-payment-submit:hover:not(:disabled),
+.tenant-complaints-page form button:hover:not(:disabled),
+.tenant-access-error button:hover {
+  background: var(--ocean-teal);
+  color: var(--white);
+}
+
+.outline-button {
+  border-color: var(--arctic-teal);
+  color: var(--ocean-teal);
+}
+
+.outline-button:hover {
+  background: var(--frozen-mint);
+}
+
+.rules-modal-overlay,
+.receipt-preview,
+.form-image-modal {
+  background: rgba(6, 44, 48, 0.68);
+}
+
+.rules-modal,
+.receipt-preview-content,
+.form-image-modal-content {
+  border: 1px solid var(--border-grey);
+  box-shadow: 0 20px 55px rgba(6, 44, 48, 0.18);
+}
+
+.rules-close-btn,
+.rules-message,
+.rules-empty {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.rules-add-section input,
+.rules-item input,
+.notice-filter select,
+.notice-form input,
+.notice-form textarea,
+.notice-form select,
+.complaint-management select,
+.complaint-management textarea,
+.correction-modal-content textarea {
+  border-color: var(--border-grey);
+}
+
+.rules-add-section input:focus,
+.rules-item input:focus,
+.complaint-management select:focus,
+.complaint-management textarea:focus {
+  border-color: var(--arctic-teal);
+  box-shadow: 0 0 0 3px rgba(15, 163, 171, 0.14);
+}
+
+.rules-item,
+.selected-pg-info,
+.notice-category,
+.property-amenities span,
+.bed-available,
+.receipt-link {
+  background: var(--frozen-mint);
+  border-color: var(--ice-mint);
+  color: var(--ocean-teal);
+}
+
+.rules-item > span,
+.selected-pg-info h3,
+.property-rent,
+.room-type,
+.room-rent,
+.payment-summary-card h2,
+.document-summary-card h3,
+.total-tenants-card .summary-card-info h3 {
+  color: var(--ocean-teal);
+}
+
+.dashboard-section,
+.property-card,
+.room-card,
+.owner-complaint-card,
+.dashboard-table-wrapper,
+.payment-summary-card,
+.document-summary-card,
+.document-submissions-section,
+.tenant-payment-card,
+.tenant-payment-empty,
+.profile-card,
+.documentation-progress,
+.requirements-section,
+.signed-form-section,
+.documentation-status,
+.tenant-notice-card,
+.tenant-complaint-card,
+.tenant-complaints-page form,
+.tenant-pg-rules,
+.my-booking-card {
+  border-color: var(--border-grey);
+  background: var(--white);
+  box-shadow: var(--surface-shadow);
+}
+
+.property-location,
+.property-description,
+.room-label,
+.room-details-grid span,
+.room-floor,
+.room-pg-name,
+.notice-meta,
+.complaint-card-header p,
+.owner-complaint-card > small,
+.dashboard-empty p,
+.dashboard-message,
+.payment-summary-card h4,
+.document-summary-card p,
+.document-table td small,
+.profile-details label,
+.documentation-header p,
+.requirements-section > p,
+.signed-form-section > p {
+  color: #607477;
+}
+
+.status-success,
+.status-verified,
+.booking-status.approved,
+.document-status.status-verified,
+.form-uploaded {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.status-pending,
+.booking-status.pending,
+.document-status.status-submitted {
+  background: #e8f4f3;
+  color: var(--ocean-teal);
+}
+
+.property-actions {
+  gap: 9px;
+}
+
+.dashboard-empty,
+.empty-state,
+.dashboard-page .empty-message,
+.dashboard-page .loading-message,
+.dashboard-page .error-message {
+  border-color: var(--border-grey);
+  background: var(--white);
+}
+
+.dashboard-error,
+.dashboard-page .error-message,
+.document-error,
+.tenant-complaints-page .error-message,
+.tenant-payment-alert.error,
+.form-error {
+  border: 1px solid #f1c8c8;
+  background: #fff3f3;
+  color: #a33d3d;
+}
+
+.dashboard-table,
+.document-table {
+  border-collapse: collapse;
+}
+
+.dashboard-table th,
+.document-table th {
+  background: var(--frozen-mint);
+  color: var(--deep-ocean);
+}
+
+.dashboard-table td,
+.document-table td {
+  color: var(--dark-text);
+  border-bottom-color: var(--border-grey);
+}
+
+.dashboard-table tbody tr:hover {
+  background: #f3fbfa;
+}
+
+.complaint-description,
+.tenant-payment-rent-info,
+.profile-details > div {
+  background: var(--light-grey);
+}
+
+.complaint-count,
+.documentation-badge,
+.documentation-badge.verified,
+.tenant-notice-card span,
+.profile-role,
+.requirement-number,
+.progress-track,
+.documentation-warning,
+.tenant-payment-note {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+  border-color: var(--ice-mint);
+}
+
+.tenant-payment-note {
+  border-left-color: var(--tropical-aqua);
+}
+
+.documentation-progress,
+.requirements-section,
+.signed-form-section,
+.documentation-status {
+  padding: 24px;
+}
+
+.progress-fill {
+  background: var(--arctic-teal);
+}
+
+.requirement-item {
+  border-color: var(--border-grey);
+}
+
+.requirement-item:has(input:checked) {
+  border-color: var(--arctic-teal);
+  background: var(--frozen-mint);
+}
+
+.upload-area {
+  border-color: var(--ice-mint);
+  background: #f5fcfb;
+}
+
+.upload-area:hover {
+  border-color: var(--arctic-teal);
+  background: var(--frozen-mint);
+}
+
+.upload-icon,
+.documentation-label {
+  color: var(--ocean-teal);
+}
+
+.tenant-payment-rent-info strong,
+.tenant-payment-note strong {
+  color: var(--deep-ocean);
+}
+
+.tenant-payment-submit,
+.documentation-submit {
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.tenant-payment-alert.success,
+.document-success,
+.documentation-success,
+.tenant-complaints-page .success-message {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+/* Tenant dashboard and routes without their own stylesheet */
+.tenant-sidebar {
+  background: var(--deep-ocean);
+  color: var(--white);
+}
+
+.tenant-sidebar h2 {
+  color: var(--ice-mint);
+}
+
+.tenant-label {
+  color: #a7cfcc;
+}
+
+.tenant-sidebar nav a {
+  color: #c6dfdd;
+}
+
+.tenant-sidebar nav a:hover,
+.tenant-sidebar nav a.active {
+  background: var(--ocean-teal);
+  color: var(--white);
+}
+
+.tenant-header {
+  border-bottom-color: var(--border-grey);
+}
+
+.tenant-header h3,
+.dashboard-home h2,
+.tenant-notices-page h2,
+.tenant-complaints-page h2,
+.tenant-pg-rules h3 {
+  color: var(--deep-ocean);
+}
+
+.tenant-content {
+  min-width: 0;
+  padding: clamp(18px, 3vw, 32px);
+}
+
+.tenant-welcome-card {
+  border: 1px solid var(--ice-mint);
+  background: var(--deep-ocean);
+  box-shadow: var(--surface-shadow);
+}
+
+.tenant-welcome-card h3 {
+  color: var(--ice-mint);
+}
+
+.tenant-welcome-card p {
+  color: var(--frozen-mint);
+}
+
+.tenant-logout-btn {
+  background: var(--arctic-teal);
+  color: var(--white);
+}
+
+.tenant-logout-btn:hover {
+  background: var(--ocean-teal);
+}
+
+.tenant-notice-card h3,
+.tenant-complaint-card h4 {
+  color: var(--ocean-teal);
+}
+
+.tenant-notice-card p,
+.tenant-complaint-card p,
+.tenant-complaints-page > p,
+.tenant-notices-page > p,
+.dashboard-home > p {
+  color: #52686b;
+}
+
+.tenant-complaints-page input,
+.tenant-complaints-page textarea {
+  border-color: var(--border-grey);
+}
+
+.my-bookings-page,
+.dashboard-home,
+.tenant-notices-page,
+.tenant-complaints-page {
+  color: var(--dark-text);
+}
+
+.my-bookings-page > h2 {
+  color: var(--deep-ocean);
+}
+
+.my-bookings-page > p {
+  color: #607477;
+}
+
+.my-bookings-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.my-booking-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--border-grey);
+  border-radius: 14px;
+}
+
+.my-booking-card h3 {
+  margin-top: 0;
+  color: var(--deep-ocean);
+}
+
+.my-booking-card p,
+.tenant-pg-rules p {
+  color: #52686b;
+  overflow-wrap: anywhere;
+}
+
+.tenant-pg-rules {
+  margin-top: 22px;
+  padding: 24px;
+  border: 1px solid var(--border-grey);
+  border-radius: 14px;
+}
+
+.tenant-pg-rules li {
+  margin: 8px 0;
+  color: #52686b;
+}
+
+.booking-status {
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.booking-status.rejected,
+.booking-status.cancelled {
+  background: #f1f3f4;
+  color: #52686b;
+}
+
+.cancel-booking-btn,
+.reject-btn,
+.request-correction-btn {
+  background: #a33d3d;
+}
+
+.cancel-booking-btn:hover,
+.reject-btn:hover,
+.request-correction-btn:hover {
+  background: #812d2d;
+}
+
+.owner-pg-container {
+  max-width: 900px;
+}
+
+.owner-dashboard {
+  background: var(--light-grey);
+  color: var(--dark-text);
+}
+
+.dashboard-label {
+  color: var(--ocean-teal);
+}
+
+.dashboard-header h1,
+.dashboard-stat-card h3,
+.section-heading h2 {
+  color: var(--deep-ocean);
+}
+
+.dashboard-header p,
+.dashboard-stat-card p {
+  color: #607477;
+}
+
+.dashboard-stat-card,
+.my-pgs-section {
+  border-color: var(--border-grey);
+  box-shadow: var(--surface-shadow);
+}
+
+.section-heading a {
+  color: var(--ocean-teal);
+}
+
+.empty-pgs {
+  border-color: var(--ice-mint);
+  background: #f5fcfb;
+}
+
+.owner-pg-heading h1 {
+  color: var(--deep-ocean);
+}
+
+.owner-pg-heading p {
+  color: #607477;
+}
+
+.owner-pg-form {
+  background: var(--white);
+  border-color: var(--border-grey);
+  box-shadow: var(--surface-shadow);
+}
+
+.form-group > label {
+  color: var(--dark-text);
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="file"],
+.form-group select,
+.form-group textarea {
+  border-color: var(--border-grey);
+}
+
+.form-group input[type="file"] {
+  padding: 9px;
+  background: var(--light-grey);
+}
+
+.form-group input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+  cursor: pointer;
+}
+
+.amenity-option {
+  border-color: var(--border-grey);
+  color: var(--dark-text);
+}
+
+.amenity-option:hover {
+  border-color: var(--arctic-teal);
+  background: var(--frozen-mint);
+}
+
+.amenity-option input {
+  accent-color: var(--arctic-teal);
+}
+
+.selected-images {
+  color: var(--ocean-teal);
+}
+
+.selected-receipt {
+  color: var(--ocean-teal);
+}
+
+.receipt-close {
+  border: 0;
+  border-radius: 7px;
+  padding: 8px 10px;
+  background: var(--frozen-mint);
+  color: var(--ocean-teal);
+}
+
+.food-menu-image {
+  display: block;
+  max-width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border: 1px solid var(--border-grey);
+  border-radius: 10px;
+}
+
+.pg-details .receipt-preview-content,
+.pg-details .food-menu-image {
+  border-color: var(--border-grey);
+}
+
+/* Shared responsiveness and overflow safeguards */
+.dashboard-page,
+.document-verification,
+.tenant-payment-page,
+.documentation-page,
+.pg-details-container {
+  min-width: 0;
+}
+
+.dashboard-table-wrapper,
+.document-table-wrapper {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  border: 1px solid var(--border-grey);
+  border-radius: 12px;
+}
+
+.dashboard-table,
+.document-table {
+  min-width: 720px;
+}
+
+.receipt-preview,
+.form-image-modal,
+.rules-modal-overlay {
+  padding: max(14px, env(safe-area-inset-top)) 16px;
+}
+
+.receipt-preview-content,
+.form-image-modal-content,
+.rules-modal {
+  width: min(100%, 850px);
+  max-height: min(90vh, 900px);
+  overflow: auto;
+}
+
+.booking-actions,
+.property-actions,
+.documentation-actions {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .owner-sidebar {
+    width: 220px;
+    min-width: 220px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .owner-sidebar {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 0;
+    padding: 14px 16px;
+  }
+
+  .dashboard-layout {
+    display: block;
+  }
+
+  .sidebar-logo {
+    margin-bottom: 12px;
+    padding: 0 6px;
+    text-align: left;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 21px;
+  }
+
+  .sidebar-logo p {
+    margin: 3px 0 0;
+  }
+
+  .sidebar-navigation {
+    flex-direction: row;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .sidebar-link,
+  .owner-sidebar > a {
+    flex: 0 0 auto;
+    padding: 10px 12px;
+    white-space: nowrap;
+  }
+
+  .sidebar-icon {
+    width: auto;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .dashboard-header {
+    min-height: 0;
+    padding: 18px 20px;
+  }
+
+  .tenant-dashboard {
+    display: block;
+  }
+
+  .tenant-sidebar {
+    padding: 16px;
+  }
+
+  .tenant-sidebar h2 {
+    margin: 0;
+  }
+
+  .tenant-label {
+    margin: 4px 0 12px;
+  }
+
+  .tenant-sidebar nav {
+    gap: 6px;
+    padding-bottom: 4px;
+  }
+
+  .tenant-sidebar nav a {
+    padding: 10px 12px;
+  }
+
+  .tenant-logout-btn {
+    width: auto;
+    margin-top: 12px;
+    padding: 9px 14px;
+  }
+
+  .tenant-header {
+    padding: 18px 20px;
+  }
+
+  .my-booking-card {
+    padding: 18px;
+  }
+
+  .pg-details {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    gap: 12px;
+  }
+
+  .navbar-links,
+  .navbar-actions {
+    gap: 12px;
+  }
+
+  .navbar-actions {
+    margin-left: auto;
+  }
+
+  .hero-visual > img {
+    max-height: 300px;
+  }
+
+  .featured-grid,
+  .features-grid,
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header {
+    align-items: flex-start;
+  }
+
+  .dashboard-header-actions {
+    gap: 10px;
+  }
+
+  .page-heading,
+  .document-page-header,
+  .documentation-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .room-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tenant-payment-rent-info {
+    grid-template-columns: 1fr;
+  }
+
+  .my-bookings-list {
+    grid-template-columns: 1fr;
+  }
+
+  .pg-section,
+  .dashboard-section,
+  .tenant-pg-rules {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar {
+    padding: 13px 4%;
+  }
+
+  .navbar-logo {
+    font-size: 21px;
+  }
+
+  .navbar-links {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  .navbar-actions .login-btn,
+  .navbar-actions .register-btn {
+    padding: 9px 11px;
+  }
+
+  .room-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .login-role-options {
+    flex-direction: column;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

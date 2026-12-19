@@ -1,0 +1,419 @@
+
+.tenant-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #F8FAFC;
+}
+
+.tenant-sidebar {
+  width: 250px;
+  background: #0F172A;
+  color: white;
+  padding: 28px 18px;
+  flex-shrink: 0;
+}
+
+.tenant-sidebar h2 {
+  color: #14B8A6;
+  margin-bottom: 5px;
+}
+
+.tenant-label {
+  color: #94A3B8;
+  font-size: 13px;
+  margin-bottom: 35px;
+}
+
+.tenant-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tenant-sidebar nav a {
+  color: #CBD5E1;
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 7px;
+  transition: 0.2s;
+}
+
+.tenant-sidebar nav a:hover,
+.tenant-sidebar nav a.active {
+  background: #0D9488;
+  color: white;
+}
+
+.tenant-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.tenant-header {
+  background: white;
+  padding: 22px 30px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.tenant-header h3 {
+  margin: 0 0 5px;
+  color: #0F172A;
+}
+
+.tenant-header p {
+  margin: 0;
+  color: #64748B;
+}
+
+.tenant-content {
+  padding: 30px;
+}
+
+.tenant-access-error {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  padding: 24px;
+}
+
+.tenant-access-error button {
+  border: 0;
+  border-radius: 7px;
+  padding: 10px 16px;
+  background: #0D9488;
+  color: #fff;
+  cursor: pointer;
+}
+
+.tenant-access-error a {
+  color: #0F766E;
+}
+
+.tenant-welcome-card {
+  margin-top: 25px;
+  padding: 28px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+}
+
+.tenant-welcome-card h3 {
+  color: #0D9488;
+}
+
+
+/* Dashboard Home */
+.dashboard-home {
+  width: 100%;
+}
+
+.dashboard-home h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 8px;
+}
+
+.dashboard-home > p {
+  color: #64748B;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Welcome Card */
+.tenant-welcome-card {
+  margin-top: 25px;
+  padding: 35px;
+  background: linear-gradient(135deg, #0D9488, #14B8A6);
+  border-radius: 14px;
+  color: white;
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.12);
+}
+
+.tenant-welcome-card h3 {
+  color: white;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.tenant-welcome-card p {
+  color: #ECFDF5;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.tenant-logout-btn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 12px;
+  background: #F59E0B;
+  color: #0F172A;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tenant-logout-btn:hover {
+  background: #D97706;
+}
+
+
+/* Tenant Notices Page */
+
+.tenant-notices-page h2 {
+  color: #0F172A;
+  margin-bottom: 8px;
+}
+
+.tenant-notices-page > p {
+  color: #64748B;
+  margin-bottom: 24px;
+}
+
+.tenant-notices-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.tenant-notice-card {
+  background: #FFFFFF;
+  padding: 24px;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tenant-notice-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.tenant-notice-card h3 {
+  color: #0D9488;
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+
+.tenant-notice-card p {
+  color: #475569;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+.tenant-notice-card span {
+  display: inline-block;
+  background: #CCFBF1;
+  color: #0F766E;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.tenant-notice-card p:last-child {
+  font-size: 13px;
+  color: #94A3B8;
+  margin-top: 18px;
+}
+
+
+/* Tenant Complaints Page */
+
+.tenant-complaints-page h2 {
+  color: #0F172A;
+  margin-bottom: 8px;
+}
+
+.tenant-complaints-page > p {
+  color: #64748B;
+  margin-bottom: 24px;
+}
+
+/* Complaint Form */
+
+.tenant-complaints-page form {
+  background: #FFFFFF;
+  padding: 26px;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  max-width: 650px;
+  margin-bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tenant-complaints-page form h3 {
+  color: #0F172A;
+  margin: 0 0 10px;
+}
+
+.tenant-complaints-page label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tenant-complaints-page input,
+.tenant-complaints-page textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #CBD5E1;
+  border-radius: 7px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.tenant-complaints-page input:focus,
+.tenant-complaints-page textarea:focus {
+  border-color: #0D9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.tenant-complaints-page textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.tenant-complaints-page form button {
+  background: #0D9488;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s ease;
+}
+
+.tenant-complaints-page form button:hover {
+  background: #0F766E;
+}
+
+.tenant-complaints-page form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Complaint History */
+
+.tenant-complaints-page > h3 {
+  color: #0F172A;
+  margin-bottom: 18px;
+}
+
+.tenant-complaints-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.tenant-complaint-card {
+  background: #FFFFFF;
+  padding: 22px;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.tenant-complaint-card h4 {
+  color: #0D9488;
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.tenant-complaint-card p {
+  color: #475569;
+  line-height: 1.6;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.tenant-complaint-card strong {
+  color: #0F172A;
+}
+
+.tenant-complaint-card small {
+  display: block;
+  color: #94A3B8;
+  margin-top: 16px;
+}
+
+/* Feedback Messages */
+
+.tenant-complaints-page .error-message {
+  color: #B91C1C;
+  background: #FEE2E2;
+  padding: 12px;
+  border-radius: 7px;
+}
+
+.tenant-complaints-page .success-message {
+  color: #047857;
+  background: #D1FAE5;
+  padding: 12px;
+  border-radius: 7px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .tenant-complaints-page form {
+    padding: 18px;
+  }
+
+  .tenant-complaints-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-home h2 {
+    font-size: 22px;
+  }
+
+  .tenant-welcome-card {
+    padding: 22px;
+  }
+
+  .tenant-welcome-card h3 {
+    font-size: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .tenant-dashboard {
+    flex-direction: column;
+  }
+
+  .tenant-sidebar {
+    width: auto;
+  }
+
+  .tenant-sidebar nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .tenant-sidebar nav a {
+    white-space: nowrap;
+  }
+
+  .tenant-content {
+    padding: 18px;
+  }
+}

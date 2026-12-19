@@ -1,0 +1,173 @@
+
+.tenant-payment-page {
+  padding: 25px;
+  color: #29272D;
+}
+
+.tenant-payment-heading {
+  margin-bottom: 25px;
+}
+
+.tenant-payment-heading h2 {
+  color: #29272D;
+  margin-bottom: 8px;
+}
+
+.tenant-payment-heading p {
+  color: #77717B;
+}
+
+.tenant-payment-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E1E7;
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 750px;
+}
+
+.tenant-payment-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.tenant-payment-form-group label {
+  font-weight: 600;
+  color: #29272D;
+}
+
+.tenant-payment-form-group input,
+.tenant-payment-form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #E5E1E7;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  background: #FFFFFF;
+  color: #29272D;
+}
+
+.tenant-payment-form-group input:focus,
+.tenant-payment-form-group select:focus {
+  border-color: #786580;
+}
+
+.tenant-payment-form-group small {
+  color: #77717B;
+}
+
+.selected-receipt {
+  color: #786580;
+  font-size: 13px;
+}
+
+.tenant-payment-rent-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 18px;
+  background: #F1ECF3;
+  border-radius: 9px;
+  margin-bottom: 22px;
+}
+
+.tenant-payment-rent-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.tenant-payment-rent-info span {
+  font-size: 12px;
+  color: #77717B;
+}
+
+.tenant-payment-rent-info strong {
+  color: #66536F;
+  font-size: 14px;
+}
+
+.tenant-payment-note {
+  background: #F5EFE3;
+  border-left: 4px solid #C6A15B;
+  padding: 15px;
+  margin-bottom: 22px;
+  border-radius: 5px;
+}
+
+.tenant-payment-note strong {
+  color: #66536F;
+}
+
+.tenant-payment-note p {
+  color: #77717B;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+
+.tenant-payment-submit {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  background: #786580;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tenant-payment-submit:hover {
+  background: #66536F;
+}
+
+.tenant-payment-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tenant-payment-alert {
+  padding: 13px 16px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+}
+
+.tenant-payment-alert.error {
+  background: #FCE8E8;
+  color: #B42318;
+}
+
+.tenant-payment-alert.success {
+  background: #E8F5EC;
+  color: #237A43;
+}
+
+.tenant-payment-empty {
+  background: #FFFFFF;
+  border: 1px solid #E5E1E7;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.tenant-payment-empty p {
+  color: #77717B;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .tenant-payment-page {
+    padding: 15px;
+  }
+
+  .tenant-payment-card {
+    padding: 17px;
+  }
+
+  .tenant-payment-rent-info {
+    grid-template-columns: 1fr;
+  }
+}
